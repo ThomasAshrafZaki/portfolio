@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Utilities & small tweaks */
+:root {
+  --accent: #06b6d4;
+  /* turquoise accent — غيّره لو حابب */
+  --muted: #6b7280;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+html,
+body,
+#root {
+  height: 100%
+}
+
+body {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+}
+
+/* subtle card */
+.card {
+  @apply bg-white/70 border border-gray-100 rounded-2xl shadow-md p-6;
+}
+
+/* responsive container helper */
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
