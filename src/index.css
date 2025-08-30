@@ -2,30 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Utilities & small tweaks */
+/* استيراد خط Inter للاستخدام في الصفحة */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+/* متغيرات أساسية يمكن تعديلها بسهولة */
 :root {
-  --accent: #06b6d4;
-  /* turquoise accent — غيّره لو حابب */
-  --muted: #6b7280;
-  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  --accent: #00c2a8;
+  --accent-2: #06b39a;
+  --bg-deep: #071022;
 }
 
-html,
-body,
-#root {
-  height: 100%
-}
-
+/* إعداد الخط الأساسي */
 body {
-  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, var(--bg-deep) 0%, #071427 40%, #021921 100%);
+  color: #e6f7f8;
 }
 
-/* subtle card */
-.card {
-  @apply bg-white/70 border border-gray-100 rounded-2xl shadow-md p-6;
-}
-
-/* responsive container helper */
-.container {
-  @apply max-w-6xl mx-auto px-4;
-}
+/* استيراد ستايلات App (تكون الأخيرة حتى تغلب على قواعد Tailwind إذا لزم) */
+@import "./App.css";
